@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Frame Alchemy - Where Every Frame Tells a Story. Discover movies, TV shows, anime, hidden gems, and AI-powered recommendations by Rishi Bhattacharjee.">
+  <meta name="keywords" content="Frame Alchemy, Movie Recommendations, Rishi Bhattacharjee, Cinema, Film Reviews, PickMyMovie AI, Anime">
+  <meta name="author" content="Rishi Bhattacharjee">
+  
+  <title>Frame Alchemy | Where Every Frame Tells a Story</title>
+
+  <!-- Google Fonts: Cinzel for cinematic headers, Plus Jakarta Sans for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader-overlay">
+    <div class="loader-content">
+      <div class="alchemy-symbol">
+        <span class="ring-outer"></span>
+        <span class="ring-inner"></span>
+        <i class="fa-solid fa-film loader-icon"></i>
+      </div>
+      <h2 class="loader-title">FRAME ALCHEMY</h2>
+      <p class="loader-tagline">Crafting Cinematic Experiences...</p>
+    </div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-accent">FRAME</span> ALCHEMY
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#search" class="nav-link">Search</a>
+        <a href="#trending" class="nav-link">Trending</a>
+        <a href="#anime" class="nav-link">Anime</a>
+        <a href="#categories" class="nav-link">Genres</a>
+        <a href="#ai-assistant" class="nav-link nav-highlight">
+          <i class="fa-solid fa-robot"></i> PickMyMovie AI
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://framealchemy17.zapier.app" target="_blank" rel="noopener" class="btn btn-gold btn-sm">
+          <i class="fa-solid fa-sparkles"></i> AI Recs
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Fullscreen Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-overlay"></div>
+      <div class="hero-particles" id="particles"></div>
+      
+      <div class="hero-content">
+        <div class="hero-badge animate-fade">
+          <i class="fa-solid fa-crown text-gold"></i> Premium Movie Discovery Platform
+        </div>
+        
+        <h1 class="hero-title animate-title">
+          FRAME <span class="text-primary">ALCHEMY</span>
+        </h1>
+        
+        <p class="hero-subheading">
+          <span id="typing-text">Where Every Frame Tells a Story.</span>
+          <span class="cursor">|</span>
+        </p>
+
+        <p class="hero-description">
+          Curated cinematic masterworks, in-depth film analysis, hidden gems, and real-time AI recommendations tailored for genuine film enthusiasts.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#trending" class="btn btn-primary btn-glow">
+            <i class="fa-solid fa-play"></i> Explore Movies
+          </a>
+          <a href="https://www.instagram.com/framealchemy17?igsh=MTdybWhkMDloZ3htag==" target="_blank" rel="noopener" class="btn btn-outline">
+            <i class="fa-brands fa-instagram"></i> Follow Instagram
+          </a>
+          <a href="https://framealchemy17.zapier.app" target="_blank" rel="noopener" class="btn btn-gold">
+            <i class="fa-solid fa-wand-magic-sparkles"></i> Try PickMyMovie AI
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-scroll-indicator">
+        <a href="#about" aria-label="Scroll down">
+          <span>Scroll</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="glass-card about-card">
+          <div class="about-grid">
+            <div class="about-avatar-wrapper">
+              <div class="avatar-ring"></div>
+              <div class="avatar-frame">
+                <img src=Rishi Bhattacharjee - Founder & Creator" class="avatar-img">
+              </div>
+              <div class="avatar-badge">
+                <i class="fa-solid fa-clapperboard"></i> Creator
+              </div>
+            </div>
+
+            <div class="about-info">
+              <span class="section-subtitle">THE VISIONARY BEHIND THE FRAME</span>
+              <h2 class="section-title">About Frame Alchemy</h2>
+              <div class="gold-divider"></div>
+              
+              <p class="about-text leading-p">
+                Hi, I'm <strong class="text-gold">Rishi Bhattacharjee</strong>, creator of Frame Alchemy.
+              </p>
+              <p class="about-text">
+                I share movie reviews, deep cinematic recommendations, and visual breakdowns to help film lovers bypass algorithmic boredom and discover their next favorite masterpiece or obscure cult favorite.
+              </p>
+              
+              <div class="about-features">
+                <div class="feature-item">
+                  <i class="fa-solid fa-gem text-gold"></i>
+                  <span>Curated Hidden Gems</span>
+                </div>
+                <div class="feature-item">
+                  <i class="fa-solid fa-brain text-primary"></i>
+                  <span>AI Powered Matching</span>
+                </div>
+                <div class="feature-item">
+                  <i class="fa-solid fa-film text-gold"></i>
+                  <span>In-Depth Film Essays</span>
+                </div>
+              </div>
+
+              <div class="about-social">
+                <a href="https://www.instagram.com/framealchemy17?igsh=MTdybWhkMDloZ3htag==" target="_blank" rel="noopener" class="social-chip">
+                  <i class="fa-brands fa-instagram"></i> @framealchemy17
+                </a>
+                <span class="developer-tag">Designed & Developed by Rishi Bhattacharjee</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Statistics Section -->
+    <section id="stats" class="section stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="glass-card stat-card">
+            <div class="stat-icon"><i class="fa-brands fa-instagram"></i></div>
+            <div class="stat-number" data-target="31000" data-suffix="K+">0</div>
+            <div class="stat-label">Instagram Followers</div>
+          </div>
+
+          <div class="glass-card stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-film"></i></div>
+            <div class="stat-number" data-target="142" data-suffix="+">0</div>
+            <div class="stat-label">Movie Recommendations</div>
+          </div>
+
+          <div class="glass-card stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-eye"></i></div>
+            <div class="stat-number" data-target="2500000" data-suffix="M+">0</div>
+            <div class="stat-label">Total Visual Views</div>
+          </div>
+
+          <div class="glass-card stat-card highlight-card">
+            <div class="stat-icon text-gold"><i class="fa-solid fa-robot"></i></div>
+            <div class="stat-number text-gold">24/7</div>
+            <div class="stat-label">AI Powered Assistant</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Movie Search Section -->
+    <section id="search" class="section search-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">DISCOVER YOUR NEXT WATCH</span>
+          <h2 class="section-title">Instant Movie Search</h2>
+          <div class="gold-divider center"></div>
+        </div>
+
+        <div class="search-box-wrapper glass-card">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="movie-search-input" placeholder="Search movies by title, director, or keyword..." autocomplete="off">
+          <button id="search-clear-btn" class="search-clear hidden" aria-label="Clear Search"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div id="search-results-container" class="search-results-wrapper hidden">
+          <h3 class="search-results-title">Search Results</h3>
+          <div id="search-grid" class="movie-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Trending Movies Section -->
+    <section id="trending" class="section movies-section">
+      <div class="container">
+        <div class="section-header flex-between">
+          <div>
+            <span class="section-subtitle">WHAT'S HOT THIS WEEK</span>
+            <h2 class="section-title">Trending Movies</h2>
+            <div class="gold-divider"></div>
+          </div>
+          <div class="badge-tag"><i class="fa-solid fa-fire text-primary"></i> TMDb Live Data</div>
+        </div>
+
+        <div id="trending-grid" class="movie-grid">
+          <!-- Dynamically Populated by TMDb API -->
+          <div class="loading-cards">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Top Rated Movies Section -->
+    <section id="top-rated" class="section movies-section bg-darker">
+      <div class="container">
+        <div class="section-header flex-between">
+          <div>
+            <span class="section-subtitle">CRITICALLY ACCLAIMED</span>
+            <h2 class="section-title">Top Rated Masterpieces</h2>
+            <div class="gold-divider"></div>
+          </div>
+          <div class="badge-tag"><i class="fa-solid fa-star text-gold"></i> All Time Greats</div>
+        </div>
+
+        <div id="top-rated-grid" class="movie-grid">
+          <!-- Dynamically Populated -->
+          <div class="loading-cards">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Popular TV Shows Section -->
+    <section id="tv-shows" class="section movies-section">
+      <div class="container">
+        <div class="section-header flex-between">
+          <div>
+            <span class="section-subtitle">BINGE-WORTHY SERIES</span>
+            <h2 class="section-title">Popular TV Shows</h2>
+            <div class="gold-divider"></div>
+          </div>
+          <div class="badge-tag"><i class="fa-solid fa-tv text-gold"></i> Binge List</div>
+        </div>
+
+        <div id="tv-shows-grid" class="movie-grid">
+          <!-- Dynamically Populated -->
+          <div class="loading-cards">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Anime Section -->
+    <section id="anime" class="section anime-section bg-darker">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">PEAK ANIMATION & STORYTELLING</span>
+          <h2 class="section-title">Essential Anime Vault</h2>
+          <p class="section-desc">Handpicked masterpieces redefining the art of animated cinema.</p>
+          <div class="gold-divider center"></div>
+        </div>
+
+        <div id="anime-grid" class="movie-grid">
+          <!-- Rendered via JS JS static curated data -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Categories Section -->
+    <section id="categories" class="section categories-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">EXPLORE BY GENRE</span>
+          <h2 class="section-title">Cinematic Categories</h2>
+          <div class="gold-divider center"></div>
+        </div>
+
+        <div class="categories-grid">
+          <button class="category-card" data-genre-id="28">
+            <i class="fa-solid fa-burst"></i>
+            <span>Action</span>
+          </button>
+          <button class="category-card" data-genre-id="80">
+            <i class="fa-solid fa-user-ninja"></i>
+            <span>Crime</span>
+          </button>
+          <button class="category-card" data-genre-id="18">
+            <i class="fa-solid fa-masks-theater"></i>
+            <span>Drama</span>
+          </button>
+          <button class="category-card" data-genre-id="53">
+            <i class="fa-solid fa-skull"></i>
+            <span>Thriller</span>
+          </button>
+          <button class="category-card" data-genre-id="878">
+            <i class="fa-solid fa-shuttle-space"></i>
+            <span>Sci-Fi</span>
+          </button>
+          <button class="category-card" data-genre-id="9648">
+            <i class="fa-solid fa-magnifying-glass-question"></i>
+            <span>Mystery</span>
+          </button>
+          <button class="category-card" data-genre-id="16">
+            <i class="fa-solid fa-wand-magic"></i>
+            <span>Animation</span>
+          </button>
+          <button class="category-card" data-genre-id="14">
+            <i class="fa-solid fa-dragon"></i>
+            <span>Fantasy</span>
+          </button>
+          <button class="category-card" data-genre-id="12">
+            <i class="fa-solid fa-compass"></i>
+            <span>Adventure</span>
+          </button>
+        </div>
+
+        <div id="genre-results-container" class="genre-results-wrapper hidden">
+          <h3 id="genre-title" class="genre-results-title">Selected Genre</h3>
+          <div id="genre-grid" class="movie-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. PickMyMovie AI Section -->
+    <section id="ai-assistant" class="section ai-section">
+      <div class="container">
+        <div class="glass-card ai-showcase-card">
+          <div class="ai-showcase-grid">
+            <div class="ai-content">
+              <div class="ai-badge">
+                <i class="fa-solid fa-brain text-gold"></i> POWERED BY ZAPIER AI
+              </div>
+              <h2 class="ai-title">PickMyMovie AI Assistant</h2>
+              <p class="ai-description">
+                Can't decide what to watch tonight? Describe your current mood, favorite directors, or specific niche tropes, and let our custom AI algorithm curate the exact film tailored for your vibe.
+              </p>
+              
+              <ul class="ai-benefits">
+                <li><i class="fa-solid fa-circle-check text-gold"></i> Personalized watchlists in seconds</li>
+                <li><i class="fa-solid fa-circle-check text-gold"></i> Intelligent mood-matching algorithm</li>
+                <li><i class="fa-solid fa-circle-check text-gold"></i> Zero endless scrolling fatigue</li>
+              </ul>
+
+              <a href="https://framealchemy17.zapier.app" target="_blank" rel="noopener" class="btn btn-gold btn-lg btn-glow">
+                <i class="fa-solid fa-comments"></i> Chat with PickMyMovie AI
+              </a>
+            </div>
+
+            <div class="ai-visual">
+              <div class="ai-chat-preview glass-card">
+                <div class="chat-header">
+                  <div class="chat-dot dot-red"></div>
+                  <div class="chat-dot dot-yellow"></div>
+                  <div class="chat-dot dot-green"></div>
+                  <span class="chat-title">PickMyMovie AI v2.4</span>
+                </div>
+                <div class="chat-body">
+                  <div class="chat-bubble user-bubble">
+                    "Recommend a dark mind-bending thriller with a twist like Shutter Island."
+                  </div>
+                  <div class="chat-bubble ai-bubble">
+                    "I recommend <strong>'Incendies' (2010)</strong> or <strong>'Coherence' (2013)</strong>. Both feature slow-burn tension, psychological depth, and unforgettable climax reveals."
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Instagram Section -->
+    <section id="instagram" class="section instagram-section bg-darker">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">JOIN OUR COMMUNITY</span>
+          <h2 class="section-title">Follow Frame Alchemy</h2>
+          <p class="section-desc">Join over 31,000+ film lovers on Instagram for daily reviews, breakdown reels, and recommendations.</p>
+          <div class="gold-divider center"></div>
+        </div>
+
+        <div class="insta-stats-card glass-card text-center">
+          <div class="insta-header">
+            <i class="fa-brands fa-instagram insta-icon"></i>
+            <div>
+              <h3 class="insta-handle">@framealchemy17</h3>
+              <p class="insta-followers">31,000+ Film Enthusiasts</p>
+            </div>
+          </div>
+
+          <div class="insta-badges">
+            <span class="badge"><i class="fa-solid fa-film"></i> Movie Reviews</span>
+            <span class="badge"><i class="fa-solid fa-sparkles"></i> Recommendations</span>
+            <span class="badge"><i class="fa-solid fa-gem"></i> Hidden Gems</span>
+            <span class="badge"><i class="fa-solid fa-video"></i> Latest Reels</span>
+          </div>
+
+          <a href="https://www.instagram.com/framealchemy17?igsh=MTdybWhkMDloZ3htag==" target="_blank" rel="noopener" class="btn btn-primary btn-lg mt-4">
+            <i class="fa-brands fa-instagram"></i> Follow Frame Alchemy
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">GET IN TOUCH</span>
+          <h2 class="section-title">Contact Frame Alchemy</h2>
+          <p class="section-desc">For collaborations, movie discussions, or inquiries, send a direct message.</p>
+          <div class="gold-divider center"></div>
+        </div>
+
+        <div class="contact-card glass-card">
+          <form id="contact-form" class="contact-form">
+            <div class="form-group">
+              <input type="text" id="contact-name" class="form-control" placeholder=" " required>
+              <label for="contact-name" class="form-label">Your Name</label>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="contact-email" class="form-control" placeholder=" " required>
+              <label for="contact-email" class="form-label">Your Email</label>
+            </div>
+
+            <div class="form-group">
+              <textarea id="contact-message" class="form-control" rows="5" placeholder=" " required></textarea>
+              <label for="contact-message" class="form-label">Your Message</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+
+            <div id="form-status" class="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 13. Movie Detail Modal / Popup -->
+  <div id="movie-modal" class="modal-overlay hidden" aria-hidden="true">
+    <div class="modal-card glass-card">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      
+      <div class="modal-body">
+        <div class="modal-poster-wrapper">
+          <img id="modal-poster" src="" alt="Movie Poster">
+        </div>
+
+        <div class="modal-details">
+          <span id="modal-type-badge" class="badge-gold">Movie</span>
+          <h2 id="modal-title" class="modal-title">Movie Title</h2>
+          
+          <div class="modal-meta">
+            <span id="modal-rating" class="modal-meta-item"><i class="fa-solid fa-star text-gold"></i> 8.5</span>
+            <span id="modal-date" class="modal-meta-item"><i class="fa-regular fa-calendar"></i> 2024</span>
+          </div>
+
+          <p id="modal-overview" class="modal-overview">
+            Full movie description will be rendered here dynamically.
+          </p>
+
+          <div id="modal-trailer-container" class="modal-trailer-wrapper hidden">
+            <iframe id="modal-trailer-iframe" src="" title="Movie Trailer" frameborder="0" allowfullscreen></iframe>
+          </div>
+
+          <div class="modal-actions">
+            <button id="modal-trailer-btn" class="btn btn-primary">
+              <i class="fa-solid fa-play"></i> Watch Trailer
+            </button>
+            <a id="modal-ai-btn" href="https://framealchemy17.zapier.app" target="_blank" rel="noopener" class="btn btn-outline">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> Ask AI Similar
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back To Top Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- 14. Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">
+            <span class="text-primary">FRAME</span> ALCHEMY
+          </a>
+          <p class="footer-tagline">Where Every Frame Tells a Story.</p>
+          <p class="footer-dev">
+            Created with passion by <strong class="text-gold">Rishi Bhattacharjee</strong>
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Navigation</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#search">Search</a></li>
+            <li><a href="#trending">Trending</a></li>
+            <li><a href="#anime">Anime</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>AI Tools & Links</h4>
+          <ul>
+            <li><a href="https://framealchemy17.zapier.app" target="_blank" rel="noopener">PickMyMovie AI</a></li>
+            <li><a href="https://www.instagram.com/framealchemy17?igsh=MTdybWhkMDloZ3htag==" target="_blank" rel="noopener">Instagram Community</a></li>
+            <li><a href="#contact">Contact Rishi</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom flex-between">
+        <p>&copy; 2026 Frame Alchemy. All rights reserved. Designed & Developed by Rishi Bhattacharjee.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/framealchemy17?igsh=MTdybWhkMDloZ3htag==" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://framealchemy17.zapier.app" target="_blank" rel="noopener" aria-label="AI Assistant">
+            <i class="fa-solid fa-robot"></i>
+          </a>
+          <a href="#contact" aria-label="Contact">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
